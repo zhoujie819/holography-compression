@@ -1,0 +1,10 @@
+# Install torch/torchvision together from the CUDA 11.8 index first (README).
+numpy==1.26.4
+scipy==1.15.3
+Pillow==12.1.1
+# 4.12+ requires NumPy 2 in fresh pip installs; use the compatible 4.11 wheel.
+opencv-python==4.11.0.86
+scikit-image==0.25.2
+imageio==2.37.3
+matplotlib==3.10.8
+complexPyTorch==0.4

@@ -1,0 +1,152 @@
+[
+  {
+    "file": "ASM.py",
+    "bytes": 8079,
+    "sha256": "fbbcc977971103909c1e7d23286129a2c171b44327f3023297109a34d70ff635"
+  },
+  {
+    "file": "README.md",
+    "bytes": 1584,
+    "sha256": "5f7608048c5238ab72875b0347f05b8954e1fcda5d0316e29bfd7b7c3faaef7c"
+  },
+  {
+    "file": "THIRD_PARTY_NOTICES.md",
+    "bytes": 2002,
+    "sha256": "bcc05854dd4f0b39edf866a387e15ce068685f37f904d25f477c3b70e6391584"
+  },
+  {
+    "file": "build_codecs.py",
+    "bytes": 1092,
+    "sha256": "4679efb0af01cfe7b843c8efdbde004b5eecd2f39179b38e267f48b93891a3a0"
+  },
+  {
+    "file": "codecs_image.py",
+    "bytes": 7006,
+    "sha256": "8754fc960ed364b648bc412b968277b54a33748407a0081468f8ee56f64d00b1"
+  },
+  {
+    "file": "configs/cdhnet_1920x1072.json",
+    "bytes": 558,
+    "sha256": "6c5a18463e9e7f70d4bc5fbc009beccc1e3017ccdde449521b2d810803b66777"
+  },
+  {
+    "file": "configs/cdhnet_3840x2160.json",
+    "bytes": 561,
+    "sha256": "8bc3c4e6b1ad292fb2172a85e29100f22806051f9f9941153c51e969efad3e84"
+  },
+  {
+    "file": "core.py",
+    "bytes": 2543,
+    "sha256": "ef95e083fd28b5e6a7e52ae0bfd1c8d58f71338e69fdb1f6e8957b830dc0ca3e"
+  },
+  {
+    "file": "dataload.py",
+    "bytes": 1742,
+    "sha256": "63a36cc36a2ab87472f1301ad2cb01e9c6aa2ffa0436979c551855630e8ade93"
+  },
+  {
+    "file": "docs/environment_observed.json",
+    "bytes": 396,
+    "sha256": "edf5c6f7b908c9292eb6f388dd33f6f8e9785b2dbcf8963c9e72dff1145bb1cb"
+  },
+  {
+    "file": "docs/third_party_commits.json",
+    "bytes": 113,
+    "sha256": "d5637a0789c5bfb242eb6ccad7641f51f8c472dfd64842885a9d9c985876a94f"
+  },
+  {
+    "file": "evaluate.py",
+    "bytes": 6060,
+    "sha256": "852ca9b0ad21d3a42c94ec881286d448bcbf857642f0f921f1ff1e9360420d4b"
+  },
+  {
+    "file": "examples/0882.png",
+    "bytes": 3829435,
+    "sha256": "573345fb42061a43fe8f1c0b3b9faf57cdd77189782a4d89b78c31e421f19115"
+  },
+  {
+    "file": "examples/0900.png",
+    "bytes": 3849317,
+    "sha256": "06717f2a8f5d21fcec9a9229a7ecaab44dec0343406a59464382f5c4fdea3023"
+  },
+  {
+    "file": "examples/manifest.json",
+    "bytes": 493,
+    "sha256": "64e3237398ab6a96842edb472fe54ce67e175871c8e41899c28dc84d770ebcd5"
+  },
+  {
+    "file": "model.py",
+    "bytes": 4768,
+    "sha256": "b95d981d135e17c77bdd7c4b80b6fab6d7e83a75c69b07e35b32a23e03178c4a"
+  },
+  {
+    "file": "phase_mapping.py",
+    "bytes": 473,
+    "sha256": "6f7fa282452b3064bc7ab9fd38fd7e689af619b27493bfa0cd01f65ade24e675"
+  },
+  {
+    "file": "prepare_uvg.py",
+    "bytes": 1051,
+    "sha256": "add30ab2071a8bf32e288dd1f8dd0e6ef36c0d8ad2c170f3fc0ecb78d810788d"
+  },
+  {
+    "file": "pytorch_prototyping.py",
+    "bytes": 25336,
+    "sha256": "12e0da8f27f452639da5a2802f8d8c0d7afca30f0262639a0081b58deaead77d"
+  },
+  {
+    "file": "requirements.txt",
+    "bytes": 301,
+    "sha256": "6cbfc066eab728f0f204836950512c0c52fbacbb829750c90d4bedb7157ec59d"
+  },
+  {
+    "file": "tests/test_metrics.py",
+    "bytes": 610,
+    "sha256": "08c52c06db9d28654e4665b5f83a34da12d3d4da7945a3fb701a65cdb61fa280"
+  },
+  {
+    "file": "utils.py",
+    "bytes": 16360,
+    "sha256": "0d460a43aaf5780cd49eedb80aeed6535e55dd93d944760095fd23e7bf1aa26d"
+  },
+  {
+    "file": "verify_package.py",
+    "bytes": 596,
+    "sha256": "5258ea5ffbfb02d8167d9985e754c62edf4666b5e3dc256949046fb4b2f1544d"
+  },
+  {
+    "file": "video_codec_eval.py",
+    "bytes": 6393,
+    "sha256": "5cb248a3c2e6895bf4a309ac9f63a2c0a9d8c6a0037a87c9cc7c67be8178e00b"
+  },
+  {
+    "file": "vvc_lowdelay_p.cfg",
+    "bytes": 412,
+    "sha256": "8e09637f2ac0ba6fac96d1f56254f11d02066aa8450417c4c5db966bfcac18f0"
+  },
+  {
+    "file": "weights/cdhnet_1920x1072_baseline.pth",
+    "bytes": 5854075,
+    "sha256": "3fc51bc18b54794c2a95ddcc7d3f2d0a7e19f92d8700f308e828feae4025d9ea"
+  },
+  {
+    "file": "weights/cdhnet_1920x1072_ours.pth",
+    "bytes": 5853199,
+    "sha256": "b944ece6c932d3c1917ef7f66bba3433094d82c895cee966680b310541337009"
+  },
+  {
+    "file": "weights/cdhnet_3840x2160_baseline.pth",
+    "bytes": 5854075,
+    "sha256": "481be1bc802d5d00da2052daf12a12d97f162757c4b3be4555fbac8dd8a44da7"
+  },
+  {
+    "file": "weights/cdhnet_3840x2160_ours.pth",
+    "bytes": 5853199,
+    "sha256": "42229baaa77d1bffc62bd0f34da26cf05c15458b37b22b8c5823514d11329cd7"
+  },
+  {
+    "file": "weights/manifest.json",
+    "bytes": 1267,
+    "sha256": "752caad75ba7e46a4bd3a6babe76c528a873021887fad940cfb08f8db929090f"
+  }
+]
