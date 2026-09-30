@@ -1,0 +1,16 @@
+[
+  {
+    "file": "0882.png",
+    "subject": "butterfly",
+    "source": "DIV2K validation",
+    "sha256": "573345fb42061a43fe8f1c0b3b9faf57cdd77189782a4d89b78c31e421f19115",
+    "usage": "Academic research; copyright retained by original owner"
+  },
+  {
+    "file": "0900.png",
+    "subject": "car",
+    "source": "DIV2K validation",
+    "sha256": "06717f2a8f5d21fcec9a9229a7ecaab44dec0343406a59464382f5c4fdea3023",
+    "usage": "Academic research; copyright retained by original owner"
+  }
+]
