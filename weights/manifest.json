@@ -1,0 +1,42 @@
+[
+  {
+    "file": "weights/cdhnet_1920x1072_baseline.pth",
+    "model": "CDHNET",
+    "role": "baseline",
+    "sha256": "3fc51bc18b54794c2a95ddcc7d3f2d0a7e19f92d8700f308e828feae4025d9ea",
+    "bytes": 5854075,
+    "generator_tensors": 158,
+    "tensor_equality_verified": true,
+    "weights_only_load_verified": true
+  },
+  {
+    "file": "weights/cdhnet_1920x1072_ours.pth",
+    "model": "CDHNET",
+    "role": "ours",
+    "sha256": "b944ece6c932d3c1917ef7f66bba3433094d82c895cee966680b310541337009",
+    "bytes": 5853199,
+    "generator_tensors": 158,
+    "tensor_equality_verified": true,
+    "weights_only_load_verified": true
+  },
+  {
+    "file": "weights/cdhnet_3840x2160_baseline.pth",
+    "model": "CDHNET",
+    "role": "baseline",
+    "sha256": "481be1bc802d5d00da2052daf12a12d97f162757c4b3be4555fbac8dd8a44da7",
+    "bytes": 5854075,
+    "generator_tensors": 158,
+    "tensor_equality_verified": true,
+    "weights_only_load_verified": true
+  },
+  {
+    "file": "weights/cdhnet_3840x2160_ours.pth",
+    "model": "CDHNET",
+    "role": "ours",
+    "sha256": "42229baaa77d1bffc62bd0f34da26cf05c15458b37b22b8c5823514d11329cd7",
+    "bytes": 5853199,
+    "generator_tensors": 158,
+    "tensor_equality_verified": true,
+    "weights_only_load_verified": true
+  }
+]
