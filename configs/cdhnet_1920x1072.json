@@ -1,0 +1,34 @@
+{
+  "model": {
+    "image_res": [
+      1072,
+      1920
+    ],
+    "roi_res": [
+      880,
+      1600
+    ],
+    "channel": 2,
+    "pitch": 8e-06,
+    "wl": 6.71e-07,
+    "z": 0.2,
+    "generator": "CDHNET",
+    "datapath": "data/DIV2K",
+    "resume": "weights/cdhnet_1920x1072_baseline.pth"
+  },
+  "evaluation": {
+    "qps": [
+      12,
+      17,
+      22,
+      27,
+      32,
+      37,
+      42
+    ],
+    "vvc_ibc": 1,
+    "torch_cpu_threads": 4,
+    "seed": 45,
+    "psnr": "ROI amplitude, unit peak, no fitted scaling or per-image normalization"
+  }
+}
