@@ -55,9 +55,19 @@
     "sha256": "d5637a0789c5bfb242eb6ccad7641f51f8c472dfd64842885a9d9c985876a94f"
   },
   {
+    "file": "benchmark_net2.py",
+    "bytes": 2809,
+    "sha256": "847fced03c098123d9eeb67c097961b11b157eb323a27b200932a83d820d6376"
+  },
+  {
     "file": "evaluate.py",
-    "bytes": 6060,
-    "sha256": "852ca9b0ad21d3a42c94ec881286d448bcbf857642f0f921f1ff1e9360420d4b"
+    "bytes": 6301,
+    "sha256": "237157a4a09c447392cf2082d0d9cadc7a762dd59219c8ed71b7e22d340a35ac"
+  },
+  {
+    "file": "fast_net2.py",
+    "bytes": 1882,
+    "sha256": "d29d77040f8794e77e4c706cb20bf8abe32760af52fb864cdf73e640a5bc32af"
   },
   {
     "file": "examples/0882.png",
