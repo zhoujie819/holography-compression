@@ -15,6 +15,23 @@ Install FFmpeg with libx265 for HEVC. For VVC, install Git, CMake and a C++ comp
 
 ## Evaluation
 
+For the released FP32 CDHNet checkpoints, add `--fast-net2` for planar
+PyTorch inference or `--fused-net2` for the CUDA kernels. For CUDA 11.8,
+install the optional dependency with `python -m pip install cupy-cuda11x==13.4.1`.
+CuPy compiles the kernels on first use. Keep `net2_fused.cu` next to
+`fused_net2.py`. Construct the fused encoder after loading the weights.
+The CUDA path uses one complex64 image per call with both dimensions
+divisible by four. FP32 accumulation order can affect phase quantization.
+
+```bash
+python benchmark_net2.py --fused-net2 --model cdhnet_1920x1072 --role baseline --repeats 24
+python evaluate.py --fused-net2 --model cdhnet_3840x2160 --qps 22 --codecs hevc --output runs/fused-demo
+```
+
+The benchmark checks both sample images and times the last image after
+warm-up. Full generation includes the first network, ASM and net2.
+Codec, file I/O and first-use compilation are excluded.
+
 Compare baseline and ours on the butterfly and car in `examples/`:
 
 ```bash
