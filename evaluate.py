@@ -9,6 +9,7 @@ import video_codec_eval
 
 def main():
  p=argparse.ArgumentParser(description=__doc__)
+ p.add_argument('--fast-net2',action='store_true',help='Use the planar FP32 phase encoder after loading the original weights')
  p.add_argument('--model',choices=core.MODELS,default=core.MODELS[0])
  p.add_argument('--input',default=str(core.ROOT/'examples'),help='PNG folder; in video mode each child folder is an ordered sequence')
  p.add_argument('--output',required=True)
@@ -31,6 +32,9 @@ def main():
   ck,_=core.load(net,getattr(a,role) or core.ROOT/'weights'/f'{a.model}_{role}.pth')
   for k in ['image_res','roi_res','pitch','wl','z']:
    if json.dumps(ck['config'][k])!=json.dumps(cfg[k]):raise ValueError(f'Checkpoint geometry mismatch: {k}')
+  if a.fast_net2:
+   from fast_net2 import FastNet2
+   net.final_phase_only=FastNet2(net.final_phase_only).eval()
   models[role]=net
  encoders={}
  if 'hevc' in a.codecs:encoders['hevc']=HEVCIntra('medium')
